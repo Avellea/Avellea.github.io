@@ -2,9 +2,10 @@
 <html lang="en" data-theme="dracula-dark">
 <head>
 	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
 	<title>Startpage</title>
 	<link rel="stylesheet" href="src/styles/main.css">
+	<link rel="stylesheet" href="src/styles/mobile.css">
 	<link rel="icon" href="src/icons/icon.svg" type="image/x-icon" />
 </head>
 <body>
@@ -38,7 +39,7 @@
 						<circle cx="11" cy="11" r="8"></circle>
 						<line x1="21" y1="21" x2="16.65" y2="16.65"></line>
 					</svg>
-					<input type="text" id="search-input" class="search-field" placeholder="Search with Google" autofocus autocomplete="off">
+					<input type="text" id="search-input" class="search-field" placeholder="Search with Google" autofocus autocomplete="off" autocapitalize="off" enterkeyhint="search">
 					<div id="search-ghost" class="search-ghost"></div>
 				</div>
 				<div id="search-suggestions" class="suggestions-overlay"></div>
@@ -206,5 +207,6 @@
 	</dialog>
 
 	<script src="src/ts/main.bundle.js"></script>
+	<script src="src/ts/mobile.js"></script>
 </body>
 </html>
